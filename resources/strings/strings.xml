@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings>
+    <string id="AppName">Nutrition Timer</string>
+    <string id="EatNow">MANGER</string>
+    <string id="NextLabel">PROCHAIN</string>
+    <string id="NonePending">Aucun rappel</string>
+    <string id="NoActivity">En attente d'activite</string>
+    <string id="Armed">ROULAGE</string>
+    <string id="OpenHint">Reglages sur le telephone</string>
+    <string id="Dismiss">OK</string>
+    <string id="MinUnit">min</string>
+
+    <string id="R1Enabled">1. Activer</string>
+    <string id="R1Name">1. Nom (ex: Gel SiS)</string>
+    <string id="R1Minutes">1. Apres X min de roulage</string>
+
+    <string id="R2Enabled">2. Activer</string>
+    <string id="R2Name">2. Nom (ex: Barre)</string>
+    <string id="R2Minutes">2. Apres X min de roulage</string>
+
+    <string id="R3Enabled">3. Activer</string>
+    <string id="R3Name">3. Nom</string>
+    <string id="R3Minutes">3. Apres X min de roulage</string>
+
+    <string id="R4Enabled">4. Activer</string>
+    <string id="R4Name">4. Nom</string>
+    <string id="R4Minutes">4. Apres X min de roulage</string>
+
+    <string id="R5Enabled">5. Activer</string>
+    <string id="R5Name">5. Nom</string>
+    <string id="R5Minutes">5. Apres X min de roulage</string>
+</strings>

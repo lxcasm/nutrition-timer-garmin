@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<properties>
+    <property id="r1_enabled" type="boolean">true</property>
+    <property id="r1_name" type="string">Gel</property>
+    <property id="r1_minutes" type="float">45.0</property>
+
+    <property id="r2_enabled" type="boolean">true</property>
+    <property id="r2_name" type="string">Barre</property>
+    <property id="r2_minutes" type="float">90.0</property>
+
+    <property id="r3_enabled" type="boolean">false</property>
+    <property id="r3_name" type="string">Banane</property>
+    <property id="r3_minutes" type="float">120.0</property>
+
+    <property id="r4_enabled" type="boolean">false</property>
+    <property id="r4_name" type="string">Gel 2</property>
+    <property id="r4_minutes" type="float">150.0</property>
+
+    <property id="r5_enabled" type="boolean">false</property>
+    <property id="r5_name" type="string">Boisson</property>
+    <property id="r5_minutes" type="float">60.0</property>
+</properties>

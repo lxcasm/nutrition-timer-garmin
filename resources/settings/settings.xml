@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+    <setting propertyKey="@Properties.r1_enabled" title="@Strings.R1Enabled">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.r1_name" title="@Strings.R1Name">
+        <settingConfig type="alphaNumeric" required="true"/>
+    </setting>
+    <setting propertyKey="@Properties.r1_minutes" title="@Strings.R1Minutes">
+        <settingConfig type="numeric" required="true" min="1"/>
+    </setting>
+
+    <setting propertyKey="@Properties.r2_enabled" title="@Strings.R2Enabled">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.r2_name" title="@Strings.R2Name">
+        <settingConfig type="alphaNumeric" required="true"/>
+    </setting>
+    <setting propertyKey="@Properties.r2_minutes" title="@Strings.R2Minutes">
+        <settingConfig type="numeric" required="true" min="1"/>
+    </setting>
+
+    <setting propertyKey="@Properties.r3_enabled" title="@Strings.R3Enabled">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.r3_name" title="@Strings.R3Name">
+        <settingConfig type="alphaNumeric" required="true"/>
+    </setting>
+    <setting propertyKey="@Properties.r3_minutes" title="@Strings.R3Minutes">
+        <settingConfig type="numeric" required="true" min="1"/>
+    </setting>
+
+    <setting propertyKey="@Properties.r4_enabled" title="@Strings.R4Enabled">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.r4_name" title="@Strings.R4Name">
+        <settingConfig type="alphaNumeric" required="true"/>
+    </setting>
+    <setting propertyKey="@Properties.r4_minutes" title="@Strings.R4Minutes">
+        <settingConfig type="numeric" required="true" min="1"/>
+    </setting>
+
+    <setting propertyKey="@Properties.r5_enabled" title="@Strings.R5Enabled">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.r5_name" title="@Strings.R5Name">
+        <settingConfig type="alphaNumeric" required="true"/>
+    </setting>
+    <setting propertyKey="@Properties.r5_minutes" title="@Strings.R5Minutes">
+        <settingConfig type="numeric" required="true" min="1"/>
+    </setting>
+</settings>
